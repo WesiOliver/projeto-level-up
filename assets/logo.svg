@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo do Level Up">
+  <rect width="64" height="64" rx="16" fill="#1b4fd1"/>
+  <rect x="12" y="38" width="9" height="14" rx="2" fill="#fff"/>
+  <rect x="25" y="30" width="9" height="22" rx="2" fill="#fff"/>
+  <rect x="38" y="22" width="9" height="30" rx="2" fill="#fff"/>
+  <path d="M12 26 L28 15 L37 18 L50 9" fill="none" stroke="#ffb547" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 8 L53 6 L51 17 Z" fill="#ffb547"/>
+</svg>

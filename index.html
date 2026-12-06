@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Level Up | Projeto de Acolhimento e Apoio aos Jovens Aprendizes</title>
+  <meta name="description" content="O Level Up transforma o Microsoft Teams em uma rede de apoio para jovens aprendizes: dúvidas, troca de experiências e conexão para ninguém começar a carreira sozinho.">
+  <meta name="theme-color" content="#1b4fd1">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- TROCAR: coloque aqui o endereço final do site (GitHub Pages ou Netlify) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Level Up | Projeto Criando o Futuro">
+  <meta property="og:description" content="Uma rede de apoio no Microsoft Teams para jovens aprendizes. Conheça o projeto e veja como participar.">
+  <meta property="og:image" content="https://SEU-ENDERECO/assets/og-image.png">
+  <meta property="og:url" content="https://SEU-ENDERECO/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Level Up | Projeto Criando o Futuro">
+  <meta name="twitter:description" content="Uma rede de apoio no Microsoft Teams para jovens aprendizes.">
+  <meta name="twitter:image" content="https://SEU-ENDERECO/assets/og-image.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Estilos customizados -->
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menuPrincipal" data-bs-offset="90" tabindex="0">
+
+  <!-- Header com Saudação Dinâmica e Navegação -->
+  <header class="sticky-top shadow-sm">
+    <div class="bg-primary-dark text-white py-1 small">
+      <div class="container d-flex justify-content-between align-items-center">
+        <span id="saudacaoDinamica" class="fw-semibold">Olá, seja bem-vindo(a) ao Level Up</span>
+        <span class="text-white-50 d-none d-sm-inline">Projeto Criando o Futuro</span>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-md bg-white border-bottom py-2" aria-label="Navegação principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-primary-dark" href="#inicio">
+          <img src="assets/logo.svg" alt="" width="36" height="36" onerror="this.style.display='none'">
+          <span>Level Up</span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar menu de navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-md-3 fw-semibold">
+            <li class="nav-item">
+              <a class="nav-link" href="#sobre">Sobre o projeto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#canais">Canais</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#participar">Como participar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#instagram-feed">Publicações</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#integrantes">Integrantes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contato">Contato</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero d-flex align-items-center text-white position-relative overflow-hidden" id="inicio">
+      <div class="container position-relative z-1 py-5">
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <span class="badge rounded-pill bg-amber text-primary-dark px-3 py-2 mb-3 fw-bold fs-6">
+              Projeto Criando o Futuro
+            </span>
+            <h1 class="display-1 fw-extrabold mb-3 tracking-tight">Level Up</h1>
+            <p class="lead fs-3 mb-4 hero-slogan">
+              Ninguém precisa começar a jornada profissional sozinho.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-amber btn-lg rounded-pill px-4 py-3 fw-bold shadow-sm" href="#sobre">
+                Entenda o projeto
+              </a>
+              <a class="btn btn-outline-light btn-lg rounded-pill px-4 py-3 fw-semibold" href="#participar">
+                Como participar
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grafismo decorativo -->
+      <div class="barras" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <!-- Sobre o Projeto (Detalhado e Explicativo) -->
+    <section class="py-5 py-md-6" id="sobre">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-lg-9">
+            <span class="text-uppercase text-primary fw-bold small tracking-wide">Apresentação Institucional</span>
+            <h2 class="display-6 fw-bold text-primary-dark mt-1 mb-3">O que é o Level Up e por que ele existe</h2>
+            <p class="lead text-secondary mb-3">
+              O <strong>Level Up</strong> é uma iniciativa criada por jovens aprendizes para transformar a experiência de entrada no mercado de trabalho. Utilizando o próprio ambiente corporativo do <strong>Microsoft Teams</strong>, estruturamos uma rede colaborativa de acolhimento, troca de conhecimento e suporte contínuo entre pares.
+            </p>
+            <p class="text-secondary mb-0">
+              Mais do que um simples grupo de mensagens, o projeto funciona como um canal oficial de integração entre aprendizes de diferentes áreas, turnos e unidades, reduzindo a curva de adaptação e fortalecendo o protagonismo jovem desde os primeiros dias na empresa.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bloco 1: O Desafio vs A Solução -->
+        <div class="row g-4 mb-5">
+          <div class="col-lg-6 reveal">
+            <div class="card h-100 border-0 bg-light-blue rounded-4 p-4 p-md-5">
+              <div class="card-body p-0">
+                <span class="badge bg-white text-primary border border-primary-subtle mb-3 px-3 py-2 fw-bold">
+                  O Cenário Atual
+                </span>
+                <h3 class="h4 fw-bold text-primary-dark mb-3">Os desafios de quem está começando</h3>
+                <p class="text-secondary">
+                  Para muitos jovens, o programa de aprendizagem é o primeiro contato real com a rotina corporativa. Nesse início, é comum surgir insegurança para tirar dúvidas básicas, dificuldade em entender fluxos internos e sensação de isolamento por não conhecer outros aprendizes fora do próprio setor.
+                </p>
+                <p class="text-secondary mb-0">
+                  Sem um ponto de encontro centralizado, experiências valiosas acabam ficando restritas a cada equipe, fazendo com que novos integrantes passem pelas mesmas dificuldades sozinhos.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 reveal">
+            <div class="card h-100 border-0 bg-primary-dark text-white rounded-4 p-4 p-md-5">
+              <div class="card-body p-0">
+                <span class="badge bg-amber text-primary-dark mb-3 px-3 py-2 fw-bold">
+                  Nossa Proposta
+                </span>
+                <h3 class="h4 fw-bold text-white mb-3">Uma comunidade ativa no Microsoft Teams</h3>
+                <p class="text-white-90">
+                  O Level Up aproveita uma ferramenta já presente na rotina diária de trabalho para criar uma ponte direta entre quem está chegando e quem já percorreu parte dessa trilha.
+                </p>
+                <p class="text-white-90 mb-0">
+                  Dentro da comunidade, o aprendiz encontra respostas rápidas sobre ferramentas, processos e postura profissional, além de participar de conversas organizadas por temas que aceleram seu aprendizado e ampliam sua rede de contatos interna.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bloco 2: Resumo Executivo do Projeto -->
+        <div class="card border rounded-4 shadow-sm p-4 p-md-5 mb-5 reveal">
+          <div class="row g-4">
+            <div class="col-md-4 border-bottom border-md-bottom-0 border-md-end pb-3 pb-md-0 pe-md-4">
+              <span class="text-uppercase text-primary fw-bold small d-block mb-1">Objetivo Central</span>
+              <h4 class="h5 fw-bold text-primary-dark">Acolher e conectar</h4>
+              <p class="text-secondary small mb-0">
+                Garantir que todo jovem aprendiz tenha suporte próximo, acesso à informação clara e espaço seguro para evoluir profissionalmente.
+              </p>
+            </div>
+            <div class="col-md-4 border-bottom border-md-bottom-0 border-md-end pb-3 pb-md-0 px-md-4">
+              <span class="text-uppercase text-primary fw-bold small d-block mb-1">Público-Alvo</span>
+              <h4 class="h5 fw-bold text-primary-dark">Jovens Aprendizes</h4>
+              <p class="text-secondary small mb-0">
+                Voltado tanto para recém-contratados em fase de integração quanto para aprendizes mais experientes dispostos a compartilhar vivências.
+              </p>
+            </div>
+            <div class="col-md-4 ps-md-4">
+              <span class="text-uppercase text-primary fw-bold small d-block mb-1">Plataforma</span>
+              <h4 class="h5 fw-bold text-primary-dark">Microsoft Teams</h4>
+              <p class="text-secondary small mb-0">
+                Ambiente acessível pelo computador ou celular corporativo, dividido em canais temáticos para manter as conversas organizadas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bloco 3: Os 4 Pilares de Atuação -->
+        <div class="mb-4">
+          <h3 class="h4 fw-bold text-primary-dark">Pilares de atuação</h3>
+          <p class="text-secondary">O projeto se sustenta em quatro frentes principais dentro da comunidade:</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 card-hover">
+              <div class="card-body p-0">
+                <span class="text-primary fw-bold small d-block mb-2">01</span>
+                <h4 class="h5 fw-bold text-primary-dark">Troca de experiências</h4>
+                <p class="text-secondary small mb-0">
+                  Compartilhamento real de rotinas, aprendizados e soluções práticas para desafios enfrentados no dia a dia de trabalho.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 card-hover">
+              <div class="card-body p-0">
+                <span class="text-primary fw-bold small d-block mb-2">02</span>
+                <h4 class="h5 fw-bold text-primary-dark">Apoio e acolhimento</h4>
+                <p class="text-secondary small mb-0">
+                  Recepção humanizada para novos integrantes, ajudando na adaptação cultural, comunicação interna e confiança inicial.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 card-hover">
+              <div class="card-body p-0">
+                <span class="text-primary fw-bold small d-block mb-2">03</span>
+                <h4 class="h5 fw-bold text-primary-dark">Desenvolvimento</h4>
+                <p class="text-secondary small mb-0">
+                  Curadoria de dicas de produtividade, ferramentas corporativas, estudos e habilidades comportamentais exigidas pelo mercado.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 card-hover">
+              <div class="card-body p-0">
+                <span class="text-primary fw-bold small d-block mb-2">04</span>
+                <h4 class="h5 fw-bold text-primary-dark">Conexão entre áreas</h4>
+                <p class="text-secondary small mb-0">
+                  Aproximação entre jovens de diferentes departamentos e filiais, quebrando barreiras e fortalecendo o senso de pertencimento.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como o grupo funciona (Canais) -->
+    <section class="py-5 py-md-6 bg-light-blue" id="canais">
+      <div class="container">
+        <div class="mb-4">
+          <span class="text-uppercase text-primary fw-bold small tracking-wide">Organização no Teams</span>
+          <h2 class="display-6 fw-bold text-primary-dark mt-1">Como o grupo funciona</h2>
+          <p class="lead text-secondary">Para que as informações não se percam, a comunidade é dividida em cinco canais específicos:</p>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="bg-white p-4 rounded-4 border-start border-4 border-amber shadow-sm h-100">
+              <h3 class="h5 fw-bold text-primary-dark mb-2">Dúvidas</h3>
+              <p class="text-secondary small mb-0">Espaço objetivo para perguntas sobre rotinas, sistemas, termos corporativos e orientações gerais do programa.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="bg-white p-4 rounded-4 border-start border-4 border-amber shadow-sm h-100">
+              <h3 class="h5 fw-bold text-primary-dark mb-2">Integração</h3>
+              <p class="text-secondary small mb-0">Canal de boas-vindas onde cada aprendiz se apresenta, conta em qual área atua e conhece colegas de outras equipes.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="bg-white p-4 rounded-4 border-start border-4 border-amber shadow-sm h-100">
+              <h3 class="h5 fw-bold text-primary-dark mb-2">Desenvolvimento</h3>
+              <p class="text-secondary small mb-0">Repositório contínuo de dicas de estudo, cursos gratuitos, organização pessoal e boas práticas profissionais.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-6 reveal">
+            <div class="bg-white p-4 rounded-4 border-start border-4 border-amber shadow-sm h-100">
+              <h3 class="h5 fw-bold text-primary-dark mb-2">Oportunidades</h3>
+              <p class="text-secondary small mb-0">Divulgação de processos seletivos internos, eventos corporativos, palestras e caminhos de efetivação.</p>
+            </div>
+          </div>
+
+          <div class="col-md-12 col-lg-6 reveal">
+            <div class="bg-white p-4 rounded-4 border-start border-4 border-amber shadow-sm h-100">
+              <h3 class="h5 fw-bold text-primary-dark mb-2">Papo de Aprendiz</h3>
+              <p class="text-secondary small mb-0">Ambiente leve e aberto para conversas do cotidiano, troca de experiências pessoais e fortalecimento de vínculos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como Participar -->
+    <section class="py-5 py-md-6" id="participar">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-7">
+            <span class="text-uppercase text-primary fw-bold small tracking-wide">Passo a passo</span>
+            <h2 class="display-6 fw-bold text-primary-dark mt-1">Como participar</h2>
+            <p class="lead text-secondary mb-0">O acesso à comunidade é solicitado pelo nosso Instagram em quatro etapas simples:</p>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center">
+              <div class="step-badge mx-auto mb-3">1</div>
+              <h3 class="h5 fw-bold text-primary-dark">Acesse o Instagram</h3>
+              <p class="text-secondary small mb-0">Entre no perfil oficial do projeto Level Up.</p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center">
+              <div class="step-badge mx-auto mb-3">2</div>
+              <h3 class="h5 fw-bold text-primary-dark">Abra os destaques</h3>
+              <p class="text-secondary small mb-0">Localize o destaque com o link do formulário de inscrição.</p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center">
+              <div class="step-badge mx-auto mb-3">3</div>
+              <h3 class="h5 fw-bold text-primary-dark">Preencha seus dados</h3>
+              <p class="text-secondary small mb-0">Informe seus dados corporativos corretamente para validação.</p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center">
+              <div class="step-badge mx-auto mb-3">4</div>
+              <h3 class="h5 fw-bold text-primary-dark">Aguarde a liberação</h3>
+              <p class="text-secondary small mb-0">Após a confirmação, você receberá o convite para o grupo no Teams.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <a class="btn btn-amber btn-lg rounded-pill px-5 py-3 fw-bold shadow-sm" href="https://www.instagram.com/proj.levelup/" target="_blank" rel="noopener">
+            Ir para o Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destaques do Instagram (Integração Nativa) -->
+    <section class="py-5 py-md-6 bg-light-blue" id="instagram-feed">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-5">
+          <div class="col-lg-8">
+            <span class="text-uppercase text-primary fw-bold small tracking-wide">Conteúdo Oficial</span>
+            <h2 class="display-6 fw-bold text-primary-dark mt-1">Destaques do Instagram</h2>
+            <p class="lead text-secondary mb-0">
+              Confira nossas principais publicações, novidades e dicas diretamente do perfil <strong>@proj.levelup</strong>.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+            <a href="https://www.instagram.com/proj.levelup/" target="_blank" rel="noopener" class="btn btn-outline-primary rounded-pill px-4 fw-semibold">
+              Ver perfil completo
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- POST 1 -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="instagram-embed-card bg-white rounded-4 shadow-sm p-2 h-100 d-flex flex-column justify-content-center align-items-center">
+            
+              <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DgX9XsAMU5m/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"><div style="padding:16px;"> <a href="https://www.instagram.com/p/DgX9XsAMU5m/?utm_source=ig_embed&amp;utm_campaign=loading" style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;" target="_blank"> <div style=" display: flex; flex-direction: row; align-items: center;"> <div style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;"></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;"></div></div></div><div style="padding: 19% 0;"></div> <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top: 8px;"> <div style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">Ver esse post no Instagram</div></div><div style="padding: 12.5% 0;"></div> <div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;"><div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);"></div> <div style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;"></div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);"></div></div><div style="margin-left: 8px;"> <div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;"></div> <div style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left: auto;"> <div style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);"></div> <div style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);"></div> <div style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);"></div></div></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;"></div></div></a><p style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;"><a href="https://www.instagram.com/p/DgX9XsAMU5m/?utm_source=ig_embed&amp;utm_campaign=loading" style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;" target="_blank">Um post compartilhado por Level UP! (@proj.levelup)</a></p></div></blockquote>
+<script async src="//www.instagram.com/embed.js"></script>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Integrantes (1º Com LinkedIn em ordem alfabética; 2º Sem LinkedIn em ordem alfabética; 3º Ex-aprendizes por último) -->
+    <section class="py-5 py-md-6" id="integrantes">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="text-uppercase text-primary fw-bold small tracking-wide">Equipe</span>
+          <h2 class="display-6 fw-bold text-primary-dark mt-1">Integrantes do Projeto</h2>
+          <p class="lead text-secondary">As pessoas que idealizaram e tiraram o Level Up do papel.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- 1. Igor Felipe Teixeira (Com LinkedIn) -->
+          <div class="col-6 col-sm-4 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center card-hover d-flex flex-column justify-content-between">
+              <div>
+                <div class="member-photo-wrapper mx-auto mb-3">
+                  <img src="assets/igorfelipe.jpg" alt="Foto de Igor Felipe Teixeira" class="member-photo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                  <div class="member-initials" style="display: none;" aria-hidden="true">IF</div>
+                </div>
+                <h3 class="h6 fw-bold text-primary-dark mb-2">Igor Felipe Teixeira</h3>
+              </div>
+              <div class="mt-2">
+                <a href="https://www.linkedin.com/in/igor-felipe-teixeira-20a73a395/" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm rounded-pill px-3 fw-semibold">
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Laura Paixão (Com LinkedIn) -->
+          <div class="col-6 col-sm-4 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center card-hover d-flex flex-column justify-content-between">
+              <div>
+                <div class="member-photo-wrapper mx-auto mb-3">
+                  <img src="assets/laura.jpg" alt="Foto de Laura Paixão" class="member-photo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                  <div class="member-initials" style="display: none;" aria-hidden="true">LP</div>
+                </div>
+                <h3 class="h6 fw-bold text-primary-dark mb-2">Laura Paixão</h3>
+              </div>
+              <div class="mt-2">
+                <a href="https://www.linkedin.com/in/laura-p-ba5480321/" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm rounded-pill px-3 fw-semibold">
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Maria Eduarda Teixeira Santos (Com LinkedIn) -->
+          <div class="col-6 col-sm-4 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center card-hover d-flex flex-column justify-content-between">
+              <div>
+                <div class="member-photo-wrapper mx-auto mb-3">
+                  <img src="assets/mariaeduarda.jpg" alt="Foto de Maria Eduarda Teixeira Santos" class="member-photo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                  <div class="member-initials" style="display: none;" aria-hidden="true">ME</div>
+                </div>
+                <h3 class="h6 fw-bold text-primary-dark mb-2">Maria Eduarda Teixeira Santos</h3>
+              </div>
+              <div class="mt-2">
+                <a href="https://www.linkedin.com/in/maria-eduarda-teixeira-santos-a8b8653ab/" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm rounded-pill px-3 fw-semibold">
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Raquel Izidoro Machado (Com LinkedIn) -->
+          <div class="col-6 col-sm-4 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center card-hover d-flex flex-column justify-content-between">
+              <div>
+                <div class="member-photo-wrapper mx-auto mb-3">
+                  <img src="assets/raquel.png" alt="Foto de Raquel Izidoro Machado" class="member-photo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                  <div class="member-initials" style="display: none;" aria-hidden="true">RM</div>
+                </div>
+                <h3 class="h6 fw-bold text-primary-dark mb-2">Raquel Izidoro Machado</h3>
+              </div>
+              <div class="mt-2">
+                <a href="https://www.linkedin.com/in/raquel-izidoro-machado-64809a407/" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm rounded-pill px-3 fw-semibold">
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Wesicley Santos Oliveira (Com LinkedIn) -->
+          <div class="col-6 col-sm-4 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center card-hover d-flex flex-column justify-content-between">
+              <div>
+                <div class="member-photo-wrapper mx-auto mb-3">
+                  <img src="assets/wesicley.jpg" alt="Foto de Wesicley Santos Oliveira" class="member-photo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                  <div class="member-initials" style="display: none;" aria-hidden="true">WS</div>
+                </div>
+                <h3 class="h6 fw-bold text-primary-dark mb-2">Wesicley Santos Oliveira</h3>
+              </div>
+              <div class="mt-2">
+                <a href="https://www.linkedin.com/in/wesicley-santos-oliveira/" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm rounded-pill px-3 fw-semibold">
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. Heloisa Cavalcante (Sem LinkedIn) -->
+          <div class="col-6 col-sm-4 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center card-hover d-flex flex-column justify-content-between">
+              <div>
+                <div class="member-photo-wrapper mx-auto mb-3">
+                  <img src="assets/heloise.png" alt="Foto de Heloisa Cavalcante" class="member-photo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                  <div class="member-initials" style="display: none;" aria-hidden="true">HC</div>
+                </div>
+                <h3 class="h6 fw-bold text-primary-dark mb-0">Heloisa Cavalcante</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. Júlia Freitas (Sem LinkedIn) -->
+          <div class="col-6 col-sm-4 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center card-hover d-flex flex-column justify-content-between">
+              <div>
+                <div class="member-photo-wrapper mx-auto mb-3">
+                  <img src="assets/juliagarcez.jpg" alt="Foto de Júlia Freitas" class="member-photo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                  <div class="member-initials" style="display: none;" aria-hidden="true">JF</div>
+                </div>
+                <h3 class="h6 fw-bold text-primary-dark mb-0">Júlia Freitas</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. Kerolin Roberta (Sem LinkedIn) -->
+          <div class="col-6 col-sm-4 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center card-hover d-flex flex-column justify-content-between">
+              <div>
+                <div class="member-photo-wrapper mx-auto mb-3">
+                  <img src="assets/Kerolin.png" alt="Foto de Kerolin Roberta" class="member-photo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                  <div class="member-initials" style="display: none;" aria-hidden="true">KR</div>
+                </div>
+                <h3 class="h6 fw-bold text-primary-dark mb-0">Kerolin Roberta</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- 9. Nicole Yasmim (Sem LinkedIn) -->
+          <div class="col-6 col-sm-4 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center card-hover d-flex flex-column justify-content-between">
+              <div>
+                <div class="member-photo-wrapper mx-auto mb-3">
+                  <img src="assets/nicole (2).png" alt="Foto de Nicole Yasmim" class="member-photo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                  <div class="member-initials" style="display: none;" aria-hidden="true">NY</div>
+                </div>
+                <h3 class="h6 fw-bold text-primary-dark mb-0">Nicole Yasmim</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- 10. Luís Guilherme (Por último - encerrou o ciclo de jovem aprendiz) -->
+          <div class="col-6 col-sm-4 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center card-hover d-flex flex-column justify-content-between">
+              <div>
+                <div class="member-photo-wrapper mx-auto mb-3">
+                  <img src="assets/luisguilerme.jpg" alt="Foto de Luís Guilherme" class="member-photo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                  <div class="member-initials" style="display: none;" aria-hidden="true">LG</div>
+                </div>
+                <h3 class="h6 fw-bold text-primary-dark mb-2">Luís Guilherme</h3>
+              </div>
+              <p class="small text-secondary mb-0 mt-2">
+                Participou ativamente do projeto e encerrou o ciclo de jovem aprendiz.
+              </p>
+            </div>
+          </div>
+
+          <!-- 11. Thiago dos Santos (Por último - encerrou o ciclo de jovem aprendiz) -->
+          <div class="col-6 col-sm-4 col-lg-3 reveal">
+            <div class="card h-100 border rounded-4 shadow-sm p-4 text-center card-hover d-flex flex-column justify-content-between">
+              <div>
+                <div class="member-photo-wrapper mx-auto mb-3">
+                  <img src="assets/thiagodossantos.jpg" alt="Foto de Thiago dos Santos" class="member-photo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                  <div class="member-initials" style="display: none;" aria-hidden="true">TS</div>
+                </div>
+                <h3 class="h6 fw-bold text-primary-dark mb-2">Thiago dos Santos</h3>
+              </div>
+              <p class="small text-secondary mb-0 mt-2">
+                Participou ativamente do projeto e encerrou o ciclo de jovem aprendiz.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato / Redes -->
+    <section class="py-5 py-md-6 bg-light-blue" id="contato">
+      <div class="container text-center">
+        <span class="text-uppercase text-primary fw-bold small tracking-wide">Conecte-se</span>
+        <h2 class="display-6 fw-bold text-primary-dark mt-1">Acompanhe o projeto</h2>
+        <p class="lead text-secondary mb-4">Fique por dentro das novidades ou entre em contato com a equipe.</p>
+
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a class="btn btn-outline-primary btn-lg rounded-pill px-4 fw-semibold" href="https://www.instagram.com/proj.levelup/" target="_blank" rel="noopener">
+            Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-primary-dark text-white py-4">
+    <div class="container text-center">
+      <p class="mb-1 fw-semibold">Level Up — Projeto Criando o Futuro</p>
+      <p class="small text-white-50 mb-0">&copy; 2026. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão Voltar ao Topo -->
+  <button class="btn btn-primary rounded-circle shadow voltar-topo" type="button" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- Script oficial de incorporação do Instagram (carregado de forma assíncrona) -->
+  <script async src="https://www.instagram.com/embed.js"></script>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

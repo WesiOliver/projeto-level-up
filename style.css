@@ -1,0 +1,246 @@
+:root {
+  --azul: #1b4fd1;
+  --azul-escuro: #0b2a73;
+  --ambar: #ffb547;
+  --ambar-hover: #f5a630;
+  --fundo-claro: #f1f5ff;
+  --texto: #17233f;
+
+  --fonte-titulo: "Poppins", system-ui, -apple-system, sans-serif;
+  --fonte-texto: "Nunito", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 92px;
+}
+
+body {
+  font-family: var(--fonte-texto);
+  color: var(--texto);
+  overflow-x: hidden;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: var(--fonte-titulo);
+}
+
+/* Utilitários de cores da identidade visual */
+.text-primary { color: var(--azul) !important; }
+.text-primary-dark { color: var(--azul-escuro) !important; }
+.bg-primary { background-color: var(--azul) !important; }
+.bg-primary-dark { background-color: var(--azul-escuro) !important; }
+.bg-light-blue { background-color: var(--fundo-claro) !important; }
+.bg-amber { background-color: var(--ambar) !important; }
+.border-amber { border-color: var(--ambar) !important; }
+.text-white-90 { color: rgba(255, 255, 255, 0.92) !important; }
+
+.btn-primary {
+  background-color: var(--azul);
+  border-color: var(--azul);
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  background-color: var(--azul-escuro);
+  border-color: var(--azul-escuro);
+}
+
+.btn-outline-primary {
+  color: var(--azul);
+  border-color: var(--azul);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--azul);
+  border-color: var(--azul);
+  color: #fff;
+}
+
+.btn-amber {
+  background-color: var(--ambar);
+  border-color: var(--ambar);
+  color: var(--azul-escuro);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-amber:hover, .btn-amber:focus {
+  background-color: var(--ambar-hover);
+  border-color: var(--ambar-hover);
+  color: var(--azul-escuro);
+  transform: translateY(-2px);
+}
+
+/* Acessibilidade: foco visível */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--ambar) !important;
+  outline-offset: 3px;
+}
+
+/* Navegação */
+.navbar-nav .nav-link {
+  color: var(--texto);
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--azul);
+}
+
+/* Hero Section */
+.hero {
+  min-height: calc(100svh - 86px);
+  background: linear-gradient(155deg, var(--azul-escuro) 0%, var(--azul) 100%);
+}
+
+.hero-slogan {
+  max-width: 28ch;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.py-md-6 {
+  padding-top: 5rem !important;
+  padding-bottom: 5rem !important;
+}
+
+/* Barras decorativas animadas */
+.barras {
+  position: absolute;
+  right: 4%;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  height: 55%;
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.barras span {
+  width: clamp(26px, 6vw, 68px);
+  border-radius: 12px 12px 0 0;
+  background: #fff;
+  transform-origin: bottom;
+  animation: subir 1s ease-out both;
+}
+
+.barras span:nth-child(1) { height: 35%; }
+.barras span:nth-child(2) { height: 55%; animation-delay: 0.15s; }
+.barras span:nth-child(3) { height: 78%; animation-delay: 0.3s; }
+.barras span:nth-child(4) { height: 100%; background: var(--ambar); animation-delay: 0.45s; }
+
+@keyframes subir {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+
+/* Cards e Efeitos */
+.card-hover {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(11, 42, 115, 0.1) !important;
+}
+
+/* Badge numerado dos passos */
+.step-badge {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background-color: var(--azul);
+  color: #fff;
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+/* Container dos Embeds do Instagram */
+.instagram-embed-card {
+  min-height: 360px;
+  overflow: hidden;
+  border: 1px solid #dbe4fa;
+}
+
+.instagram-embed-card .instagram-media {
+  margin: 0 !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Fotos e Avatares dos Integrantes */
+.member-photo-wrapper {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, var(--azul), var(--ambar));
+}
+
+.member-photo,
+.member-initials {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+}
+
+.member-initials {
+  place-items: center;
+  background-color: var(--azul-escuro);
+  color: #fff;
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+/* Botão Voltar ao Topo */
+.voltar-topo {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1030;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.2s ease;
+}
+
+.voltar-topo.visivel {
+  opacity: 1;
+  visibility: visible;
+}
+
+.voltar-topo:hover {
+  transform: translateY(-3px);
+}
+
+/* Animação de revelação no scroll */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.js .reveal.entrou {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .barras span { animation: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .btn-amber, .card-hover, .voltar-topo { transition: none; }
+}
